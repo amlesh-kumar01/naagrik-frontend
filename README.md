@@ -20,7 +20,7 @@
 
 **Naagrik** is a next-generation civic engagement platform that bridges the gap between citizens and local authorities. Built for modern communities, it provides a seamless experience for reporting, tracking, and resolving civic issues while empowering designated stewards to efficiently manage their assigned zones and categories.
 
-### 🎯 Key Features
+### 🎯 Key Feature is given below:
 
 - **🏠 Citizen Portal**: Report issues, track progress, engage with community
 - **🛡️ Steward Dashboard**: Manage assigned zones and categories with powerful tools
